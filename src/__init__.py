@@ -1,0 +1,1 @@
+"""DawaDost™ core AI modules: Explainable OCR, Hybrid Salt Matcher, and Clinical Safety Agent."""

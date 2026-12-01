@@ -1,0 +1,25 @@
+# Secrets & Environment Variables (NEVER push API keys)
+.env
+*.env
+
+# Python Virtual Environments & Bytecode
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Raw Datasets & Temporary Archives (Keep processed CSVs & FAISS index, ignore raw zips/images)
+data/raw/
+*.zip
+*.tar.gz
+data/ocr_clean/
+
+# Jupyter Checkpoints
+.ipynb_checkpoints/
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+.vscode/

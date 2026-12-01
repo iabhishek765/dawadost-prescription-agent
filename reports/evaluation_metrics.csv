@@ -1,0 +1,7 @@
+Module / Model,Dataset Split,Precision / Quality,Recall / Error Rate,Notes
+1. OCR Baseline (Custom CRNN + CTC),Unseen Handwritten Test Set,4.05% Word Accuracy,49.78% CER / 95.95% WER,Struggles with cursive medical ligatures
+2. OCR Production (Fine-Tuned ViT TrOCR),Unseen Handwritten Test Set,96.58% Word Accuracy (99.4% Mean Conf),2.55% CER / 3.42% WER,94.88% CER reduction vs. CRNN baseline
+3. Naive Exact String Salt Lookup,15 Noisy OCR & Negative Queries,100.0% (Exact only),0.0% Recall,Fails on minor OCR character typos
+4. Hybrid RapidFuzz + BioBERT FAISS,15 Noisy OCR & Negative Queries,100.0% Precision,100.0% Recall (F1: 100.0%),Recovers noisy spellings & filters non-Rx text
+5. Grounded DDInter Safety Checker,8 Clinical Drug-Pair Test Cases,100.0% Precision,80.0% Recall (F1: 88.9%),"Zero LLM hallucination (160,235-pair lookup)"
+6. End-to-End Inference Pipeline,30 Unseen Test Images (CPU),100.0% Auto-Verified (≥0.80),4113.9 ms / image,Real-time CPU execution with XAI heatmaps
