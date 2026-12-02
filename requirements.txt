@@ -1,11 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
 torch
 torchvision
 transformers
 datasets
 evaluate
 jiwer
-paddleocr
-paddlepaddle
 opencv-python-headless
 Pillow
 sentence-transformers
@@ -17,8 +16,5 @@ pdfplumber
 pydantic
 google-genai
 python-dotenv
-geopy
 requests
-folium
 streamlit
-streamlit-folium
