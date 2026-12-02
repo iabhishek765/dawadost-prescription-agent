@@ -19,7 +19,7 @@
 
 ## 🎯 Project Goals
 
-**DawaDost™** was designed around four core objectives for the Indian healthcare and pharmaceutical ecosystem:
+**DawaDost** was designed around four core objectives for the Indian healthcare and pharmaceutical ecosystem:
 
 1. **Legibility & Explainability:** Decode cursive handwritten prescriptions using a fine-tuned Vision Transformer (**TrOCR**) paired with cross-attention pen-stroke heatmaps and `<80%` Human-in-the-Loop verification flags.
 2. **Affordability:** Resolve noisy brand names to identical active chemical salts and milligram strengths across **246,063** Indian pharmaceutical records to surface exact-salt generic equivalents (`70%–92%` typical cost reduction).
