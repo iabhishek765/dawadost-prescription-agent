@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/dawadost_logo.png" alt="DawaDost Logo" width="260" />
 
-  # DawaDost™ — Your Smart Prescription Companion
+  # DawaDost - Your Smart Prescription Companion
   **Explainable Handwriting OCR • Exact-Salt Generic Savings • Grounded Clinical Safety & Patient Q&A**
 
   [![Python 3.12](https://img.shields.io/badge/Python-3.12-0D7A67?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
